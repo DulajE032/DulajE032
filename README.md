@@ -31,7 +31,7 @@ Connect With Me:
 
 
 
-![Matrix Rain Animation](./gemini-scvg.svg)
+![Matrix Rain Animation](./gemini-svg.svg)
 
 
 ## 🛠️ Languages & Tools
