@@ -31,12 +31,7 @@ Connect With Me:
 
 
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/DulajE032">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DulajE032&cache_seconds=7200&layout=compact&theme=github_dark&border_radius=10" alt="DulajE032's GitHub Stats" />
-  </a>
-</p>
+![Matrix Rain Animation](./matrix-rain.svg)
 
 
 ## 🛠️ Languages & Tools
